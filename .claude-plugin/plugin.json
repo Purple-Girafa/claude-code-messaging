@@ -1,0 +1,11 @@
+{
+  "name": "nats",
+  "description": "NATS event-bus channel for Claude Code - subscribe to subjects, publish/request, runtime sub/unsub. Lets agents on different machines exchange events through a NATS server.",
+  "version": "0.0.10",
+  "author": {
+    "name": "Purple Girafa"
+  },
+  "homepage": "https://github.com/Purple-Girafa/claude-code-messaging",
+  "repository": "https://github.com/Purple-Girafa/claude-code-messaging",
+  "keywords": ["nats", "messaging", "channel", "events", "mcp"]
+}

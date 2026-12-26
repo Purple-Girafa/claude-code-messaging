@@ -1,0 +1,17 @@
+{
+  "description": "NATS plugin: pin notify_to on elevation requests to this session's own NATS address",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__[A-Za-z0-9-]+(_[A-Za-z0-9-]+)*__(mcp|kb)_request_elevation",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bun \"${CLAUDE_PLUGIN_ROOT}/hooks/notify-to.ts\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

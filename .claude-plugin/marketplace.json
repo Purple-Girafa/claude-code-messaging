@@ -1,0 +1,19 @@
+{
+  "$schema": "https://code.claude.com/schemas/plugin-marketplace.json",
+  "name": "purple-girafa-claude-nats",
+  "owner": {
+    "name": "Purple Girafa"
+  },
+  "description": "Claude Code channel plugin for NATS event-bus messaging.",
+  "plugins": [
+    {
+      "name": "nats",
+      "description": "NATS event-bus channel for Claude Code. Subscribe to subjects, publish/request, runtime sub/unsub.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Purple-Girafa/claude-code-messaging.git",
+        "path": "."
+      }
+    }
+  ]
+}
